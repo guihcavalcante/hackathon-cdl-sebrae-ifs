@@ -1,0 +1,28 @@
+#ImpactoAra ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 0;
+    list-style: none;
+}
+
+#ImpactoAra li {
+    background-color: #DCFFEC;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#objetivos ul ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    padding: 0;
+    list-style: none;
+}
+
+#objetivos ul ul li {
+    background-color: #DCFFEC;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
