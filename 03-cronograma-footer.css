@@ -80,8 +80,7 @@
 }
 
 form  {
-    border: 3px solid #1B7A43;
-    border-radius: 10px;
+   
     max-width: 400px;
     height: 200px;
     padding: 20px;
@@ -118,7 +117,6 @@ footer {
     color: #F4FBF7;
     padding: 40px 20px;
     margin-top: 60px;
-    border-radius: 16px;
     display: flex;
     flex-direction: column;
     gap: 15px;
@@ -152,4 +150,27 @@ footer p:last-child {
     text-align: center;
     font-size: 0.85rem;
     opacity: 0.85;
+}
+
+#btn-voltar{
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: var(--verde-escuro);
+    color: var(--branco);
+    display: inline-block;
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    transition: transform 0.3s ease;
+}
+#btn-voltar:hover{
+    background-color: #1e9952;
+    transform: scale(1.1);
+}
+
+
+#btn-voltar a{
+      text-decoration: none;
+    color: var(--branco);
 }
