@@ -14,11 +14,11 @@
 }
 
 html{
-    scroll-behavior: smooth;
+    scroll-behavior: smooth !important;
 }
 body{
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
-    background-color: var(--fonte-principal);
+    font-family: var(--fonte-principal) ;
+    background-color: var(--branco);
     color: var(--texto-escuro);
 }
 
@@ -82,4 +82,11 @@ nav a:hover{
     border-top: 4px solid var(--verde-escuro);
     padding: 20px;
     border-radius: 10px;
+}
+
+#sobre li strong{
+    display: block;
+    color: var(--verde-escuro);
+    font-size: 1.1rem;
+    margin-bottom: 8px;
 }
