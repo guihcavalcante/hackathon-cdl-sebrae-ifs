@@ -26,3 +26,35 @@
     border-radius: 10px;
     text-align: center;
 }
+
+#premiacao ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 0;
+    list-style: none;
+}
+
+#premiacao li {
+    background-color: #DCFFEC;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#premiacao h3 {
+    color: #0D4C05;
+}
+
+@media (max-width: 700px) {
+    #ImpactoAra ul,
+    #objetivos ul ul {
+    grid-template-columns: 1fr 1fr;
+    }
+
+    #premiacao ul {
+        grid-template-columns: 1fr;
+    }
+
+}
+
